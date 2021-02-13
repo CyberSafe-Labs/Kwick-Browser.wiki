@@ -92,7 +92,7 @@ Focus mode helps keep you from getting distracted by disabling the ability to op
 
 **Content Blocking** blocks trackers and ads using the rules from [EasyList and EasyPrivacy](https://easylist.to/). There are also options to block script files and images.
 
-**Dark mode** makes the browser use a dark color scheme. If you enable this option, dark mode will be enabled at all times; otherwise, Min will automatically switch to dark mode between 10 PM and 6 AM.
+**Dark mode** makes the browser use a dark color scheme. If you enable this option, dark mode will be enabled at all times; otherwise, Kwick will automatically switch to dark mode between 10 PM and 6 AM.
 
 ## Keyboard Shortcuts
 
